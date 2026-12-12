@@ -19,7 +19,7 @@
     "typegen": "node scripts/typegen.js"
   },
   "dependencies": {
-    "eslint-plugin-antfu": "^3.3.1",
+    "eslint-plugin-antfu": "^3.3.2",
     "eslint-plugin-perfectionist": "^5.14.0",
     "exsolve": "^1.2.0",
     "oxfmt": "^0.81.0",
