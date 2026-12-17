@@ -33,7 +33,7 @@
     "@visulima/yaml": "2.0.0",
     "eslint": "10.17.0",
     "ini": "7.0.0",
-    "lefthook": "2.3.2",
+    "lefthook": "2.3.3",
     "semantic-release": "25.0.9"
   }
 }
