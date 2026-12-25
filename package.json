@@ -22,7 +22,7 @@
     "postcss-html": "^2.0.1"
   },
   "devDependencies": {
-    "@anolilab/multi-semantic-release": "4.6.7",
+    "@anolilab/multi-semantic-release": "4.6.8",
     "@mouse_484/eslint-config": "*",
     "@semantic-release/changelog": "8.0.0",
     "@semantic-release/commit-analyzer": "14.0.0",
