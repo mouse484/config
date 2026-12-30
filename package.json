@@ -30,7 +30,7 @@
     "@semantic-release/github": "13.0.2",
     "@semantic-release/npm": "14.0.1",
     "@types/node": "24.19.5",
-    "@visulima/yaml": "2.0.0",
+    "@visulima/yaml": "2.0.1",
     "eslint": "10.17.0",
     "ini": "7.0.0",
     "lefthook": "2.3.3",
